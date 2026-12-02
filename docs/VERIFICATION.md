@@ -1,4 +1,10 @@
-# Verificări — 15 octombrie 2026
+# Verificări
+
+## 2 decembrie 2026 — runtime local și informațiile din beta
+
+[Raportul și dovezile](RUNTIME-2026-12-02.md): 24 probe reale HTTP/browser pe Worker și D1 local, apoi verificarea țintită a textelor corectate la 390 și 1440 px. Fără deployment nou sau probă pe telefon fizic.
+
+## 15 octombrie 2026 — verificarea inițială
 
 - `npm test`: 9 teste API reușite pe SQLite real în memorie, cu migrarea proiectului.
 - Creare, citire din cerere nouă, listare limitată la creator, QR SVG și ștergere autorizată.

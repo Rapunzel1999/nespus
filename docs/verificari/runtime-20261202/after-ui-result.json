@@ -1,0 +1,73 @@
+{
+  "checkedAt": "2026-12-02T16:01:59.620Z",
+  "browser": "156.0.8078.4",
+  "documentSha256": "f9b5d974a90f8781453927f036193e295e87f1e2c5147fac7c54117d02b67233",
+  "views": [
+    {
+      "label": "mobile",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "faq": "Lucrurile pe care e bine să le știi.Se poate cumpăra acum?+Nu. Nespus este în beta: poți crea gratuit linkuri valabile 1, 3 sau 7 zile. Prețurile și duratele comerciale afișate sunt propuneri pentru lansare. Nu se fac plăți sau tranzacții.Destinatarul va vedea prețul?+Nu. Experiența destinatarului afișează mesajul și atmosfera aleasă, fără preț. În beta, crearea linkului este gratuită.Cum va primi surpriza?+După crearea experienței, copiezi linkul sau descarci codul QR și le trimiți tu. Nespus nu trimite e-mailuri automat. Dacă instanța are acces privat, destinatarul are nevoie și de acces la această instanță.Unde se salvează ce scriu aici?+Previzualizarea rămâne în browser. „Creează linkul gratuit” salvează mesajul și fotografia pe server. „Salvează ciorna pe dispozitiv” păstrează o copie locală, fără fotografie. Poți șterge definitiv un mesaj din „Linkurile create în acest browser”. Expirarea oprește accesul la mesaj și QR, fără să șteargă automat datele.",
+      "footer": "nespus.Unele lucruri merită mai mult decât un mesaj.Nespus · Beta gratuită · Linkuri și QR · Fără plăți",
+      "answers": [
+        {
+          "visible": true,
+          "left": 18,
+          "right": 342
+        },
+        {
+          "visible": true,
+          "left": 18,
+          "right": 342
+        },
+        {
+          "visible": true,
+          "left": 18,
+          "right": 342
+        },
+        {
+          "visible": true,
+          "left": 18,
+          "right": 342
+        }
+      ]
+    },
+    {
+      "label": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "status": 200,
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "faq": "Lucrurile pe care e bine să le știi.Se poate cumpăra acum?+Nu. Nespus este în beta: poți crea gratuit linkuri valabile 1, 3 sau 7 zile. Prețurile și duratele comerciale afișate sunt propuneri pentru lansare. Nu se fac plăți sau tranzacții.Destinatarul va vedea prețul?+Nu. Experiența destinatarului afișează mesajul și atmosfera aleasă, fără preț. În beta, crearea linkului este gratuită.Cum va primi surpriza?+După crearea experienței, copiezi linkul sau descarci codul QR și le trimiți tu. Nespus nu trimite e-mailuri automat. Dacă instanța are acces privat, destinatarul are nevoie și de acces la această instanță.Unde se salvează ce scriu aici?+Previzualizarea rămâne în browser. „Creează linkul gratuit” salvează mesajul și fotografia pe server. „Salvează ciorna pe dispozitiv” păstrează o copie locală, fără fotografie. Poți șterge definitiv un mesaj din „Linkurile create în acest browser”. Expirarea oprește accesul la mesaj și QR, fără să șteargă automat datele.",
+      "footer": "nespus.Unele lucruri merită mai mult decât un mesaj.Nespus · Beta gratuită · Linkuri și QR · Fără plăți",
+      "answers": [
+        {
+          "visible": true,
+          "left": 644,
+          "right": 1280
+        },
+        {
+          "visible": true,
+          "left": 644,
+          "right": 1280
+        },
+        {
+          "visible": true,
+          "left": 644,
+          "right": 1280
+        },
+        {
+          "visible": true,
+          "left": 644,
+          "right": 1280
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "status": "passed"
+}
