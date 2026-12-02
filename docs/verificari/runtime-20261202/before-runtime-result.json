@@ -1,0 +1,119 @@
+{
+  "startedAt": "2026-12-02T16:00:02.545Z",
+  "origin": "http://127.0.0.1:8793",
+  "sourceCommit": "a5f34e98c6ce2b98fcf6a3491409cc58e63a7fd3",
+  "browser": "156.0.8078.4",
+  "checks": [
+    {
+      "name": "Isolated database starts empty",
+      "passed": true
+    },
+    {
+      "name": "Editor served by built Worker",
+      "passed": true
+    },
+    {
+      "name": "UI creates gift through real HTTP API",
+      "passed": true
+    },
+    {
+      "name": "Share URL matches saved gift",
+      "passed": true
+    },
+    {
+      "name": "Ownership cookie is HttpOnly and SameSite Strict",
+      "passed": true
+    },
+    {
+      "name": "Gift exists in local D1",
+      "passed": true
+    },
+    {
+      "name": "One-day expiry comes from server",
+      "passed": true
+    },
+    {
+      "name": "Creator lists its gift",
+      "passed": true
+    },
+    {
+      "name": "Other browser cannot list creator gifts",
+      "passed": true
+    },
+    {
+      "name": "Other browser cannot delete creator gift",
+      "passed": true
+    },
+    {
+      "name": "Recipient can read active public link",
+      "passed": true
+    },
+    {
+      "name": "Gift response disables caching",
+      "passed": true
+    },
+    {
+      "name": "Active QR is SVG from real route",
+      "passed": true
+    },
+    {
+      "name": "QR image renders in creator browser",
+      "passed": true
+    },
+    {
+      "name": "Recipient opens actual rendered letter",
+      "passed": true
+    },
+    {
+      "name": "Recipient sees saved title",
+      "passed": true
+    },
+    {
+      "name": "Expired gift returns 404 over HTTP",
+      "passed": true
+    },
+    {
+      "name": "Expired QR returns 404 over HTTP",
+      "passed": true
+    },
+    {
+      "name": "Expired recipient sees unavailable screen",
+      "passed": true
+    },
+    {
+      "name": "Expired recipient has no open letter",
+      "passed": true
+    },
+    {
+      "name": "Creator sees expiration after reload",
+      "passed": true
+    },
+    {
+      "name": "Creator can delete expired gift",
+      "passed": true
+    },
+    {
+      "name": "Deleted row removed from D1",
+      "passed": true
+    },
+    {
+      "name": "No unhandled browser exceptions",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Local Chromium and local D1; not a hosted deployment check.",
+    "No physical device or camera QR scan.",
+    "The expiration timestamp of this one synthetic row is advanced directly in the isolated local database. No system clock change."
+  ],
+  "syntheticRowsRemoved": true,
+  "copy": {
+    "faq": "Lucrurile pe care e bine să le știi.Se poate cumpăra acum?+Nu. Aceasta este o temă nepublicată, folosită pentru pregătirea Nespus. Butoanele deschid doar exemple; nu adaugă produse în coș și nu încasează bani.Destinatarul va vedea prețul?+În produsul propus, prețul este ascuns implicit. Gestul rămâne în prim-plan. Nu măsurăm sinceritatea în bani.Cum va primi surpriza?+La lansare, printr-un e-mail separat cu linkul către experiență. Livrarea automată nu este activată în această probă.Unde se salvează ce scriu aici?+Acest atelier demonstrativ nu salvează și nu trimite mesajul prin codul Nespus. Textul se pierde la reîncărcare. Pagina este găzduită în magazinul Shopify, așa că folosește numai exemple fictive.",
+    "footer": "nespus.Unele lucruri merită mai mult decât un mesaj.Atelier de design Nespus · Temă nepublicată în Luma Lift · Fără checkout",
+    "claimsNoServerSave": true,
+    "claimsShopify": true
+  },
+  "status": "passed",
+  "finishedAt": "2026-12-02T16:00:07.009Z"
+}
