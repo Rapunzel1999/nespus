@@ -1,5 +1,9 @@
 # Criterii de acceptare și evidențe
 
+## Izolarea locală între conturi și expirări — 3 decembrie 2026
+
+[Raport și comenzi](ATLAS-ISOLATION-2026-12-03.md): două scenarii HTTP noi folosesc cookie jars separate și API-ul real pe D1 local. Verifică resursele private, accesul la conversații/telefon/calendar și revocarea accesului după expirare, păstrând istoricul permis. Zece probe SQLite țintite existente au trecut. Niciun defect de produs reprodus; aplicația nu a fost modificată. SIWC găzduit și SMS real rămân neverificate.
+
 ## Accesibilitatea versiunii private 51
 
 Am verificat [arhiva CI a PR #57](https://github.com/Rapunzel1999/nespus/actions/runs/41709736886/artifacts/13267478954) cu SHA-256 `e6abb1e78ced250bb3b969abaa39a552662192abe94844163fc64f32d5cf61a2`. Cele 18 fișiere JSON axe conțin 54 de evaluări, 27 în Chromium și 27 în WebKit mobil, cu zero încălcări raportate. Pentru fiecare browser, 21 de evaluări acoperă șapte pagini la trei lățimi. Alte șase acoperă stări de ciornă, căutări salvate și favorite. Cifrele descriu acele pagini și stări cu date locale. Testarea cu VoiceOver pe iPhone rămâne deschisă.
